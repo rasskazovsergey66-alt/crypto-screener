@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 HISTORY_DIR = BASE_DIR / "history"
 
 CONFIG = {
-    'url': 'https://ru.tradingview.com/crypto-coins-screener/',
+    'url': 'https://www.tradingview.com/crypto-coins-screener/',
     'max_coins': 200,
     'user_agent': (
         'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
