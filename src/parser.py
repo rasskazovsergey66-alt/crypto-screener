@@ -6,7 +6,7 @@ import time
 from config import CONFIG, ROW_SELECTORS
 
 
-def scroll_to_load_all_rows(page, target_count=135, max_attempts=20):
+def scroll_to_load_all_rows(page, target_count=150, max_attempts=20):
     """
     Прокручивает страницу, пока не будет загружено target_count строк
     или пока количество строк не перестанет увеличиваться.
