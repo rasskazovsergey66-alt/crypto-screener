@@ -16,10 +16,14 @@ def create_browser():
 
 
 def create_context(browser):
-    """Создание контекста браузера"""
-    print("📋 Создание контекста браузера...")
+    """Создание контекста браузера с принудительной английской локалью."""
+    print("📋 Создание контекста браузера (locale=en-US)...")
     context = browser.new_context(
         user_agent=CONFIG['user_agent'],
+        locale='en-US',  # <-- Ключевой параметр
+        extra_http_headers={
+            'Accept-Language': 'en-US,en;q=0.9'  # <-- Дублируем в заголовке
+        },
         viewport={
             "width": CONFIG['viewport_width'],
             "height": CONFIG['viewport_height'],
