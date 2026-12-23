@@ -9,7 +9,7 @@ HISTORY_DIR = BASE_DIR / "history"
 
 CONFIG = {
     'url': 'https://ru.tradingview.com/crypto-coins-screener/',
-    'max_coins': 150,
+    'max_coins': 200,
     'user_agent': (
         'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
         'AppleWebKit/537.36 (KHTML, like Gecko) '
