@@ -1,0 +1,201 @@
+﻿Инструмент;Рейтинг;Цена;Изм. %24ч;Рын. кап.;Объём USD 24ч;Циркул. предложение;Объём / Рын. капитализ.;Доминация в соцсетях %;Категория;Тех. рейтинг
+BTC;1;48,182.51 USD;+0.14%;970 B USD;8.13 B USD;20.13 M;0.0084;22.80%;Cryptocurrencies, Layer 1;Sell
+ETH;2;1,545.86 USD;+1.09%;189.13 B USD;2.92 B USD;122.35 M;0.0154;7.93%;Layer 1, Smart contract platforms, World Liberty Financial portfolio;Sell
+USDT;3;0.99894 USD;−0.01%;169.16 B USD;15.73 B USD;169.34 B;0.0930;0.36%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins, World Liberty Financial portfolio;Strong sell
+USDC;4;0.99974 USD;−0.03%;69.21 B USD;3.81 B USD;69.23 B;0.0550;1.79%;Asset-backed stablecoins, Fiat-backed stablecoins, Made in America, Stablecoins, World Liberty Financial portfolio;Sell
+BNB;5;458.61 USD;+0.95%;60.31 B USD;94.92 M USD;131.51 M;0.0016;0.30%;Centralized exchange, Exchange tokens, Layer 1, Made in China, Smart contract platforms;Sell
+XRP;6;0.75342 USD;−1.49%;48.03 B USD;535.14 M USD;63.75 B;0.0111;2.53%;Cryptocurrencies, Enterprise solutions, ISO 20022, Layer 1, Made in America;Strong sell
+SOL;7;59.401 USD;+1.47%;35.45 B USD;605.65 M USD;596.8 M;0.0171;7.31%;Layer 1, Made in America, Smart contract platforms;Sell
+TRX;8;0.28652 USD;+0.90%;27.25 B USD;92.26 M USD;95.11 B;0.0034;0.29%;Layer 1, Made in China, Payments, Smart contract platforms, World Liberty Financial portfolio;Neutral
+HYPE;9;67.259 USD;−0.98%;16.8 B USD;145.61 M USD;249.77 M;0.0087;1.62%;Decentralized exchange, Derivatives, Exchange tokens, Layer 1, Perpetuals;Sell
+ZEC;10;811.38 USD;+4.52%;13.82 B USD;328.35 M USD;17.03 M;0.0238;1.41%;Cryptocurrencies, Layer 1, Made in America, Privacy;Neutral
+LEO;11;8.9800 USD;−0.01%;8.26 B USD;240.92 K USD;919.86 M;0.0000;0.01%;Centralized exchange, Exchange tokens, Payments;Sell
+XMR;12;388.64 USD;+1.91%;7.33 B USD;43.49 M USD;18.85 M;0.0059;0.44%;Cryptocurrencies, Layer 1, Privacy;Sell
+DOGE;13;0.046210 USD;−1.53%;7.27 B USD;152.33 M USD;157.36 B;0.0209;0.80%;Animal memes, Cryptocurrencies, Layer 1, Made in America, Memes;Sell
+LINK;14;7.5271 USD;+0.91%;5.86 B USD;62.3 M USD;778.1 M;0.0106;0.58%;Analytics, Asset management, NFTs and collectibles, Cryptocurrencies, Cybersecurity, Data management and AI, DeFi, DePIN, Derivatives, Developments tools, E-commerce, Energy, Enterprise solutions, Identity, Insurance, Internet of things, Interoperability, ISO 20022, Lending and borrowing, Made in America, Metaverse, Oracles, Payments, Prediction markets, Privacy, Real estate, Real-world assets, Scaling, Smart contract platforms, Sports, Web3, World Liberty Financial portfolio;Sell
+USDE;15;0.99944 USD;−0.04%;5.41 B USD;6.76 M USD;5.41 B;0.0013;0.02%;Asset-backed stablecoins, Stablecoins;Strong sell
+ADA;16;0.12296 USD;−0.07%;4.53 B USD;104.92 M USD;36.87 B;0.0231;0.87%;ISO 20022, Layer 1, Made in America, Smart contract platforms;Sell
+DAI;17;0.99976 USD;−0.00%;4.27 B USD;6.32 M USD;4.27 B;0.0015;0.02%;Asset-backed stablecoins, DeFi, Stablecoins;Neutral
+XLM;18;0.10905 USD;−0.66%;3.9 B USD;44.1 M USD;35.78 B;0.0113;0.30%;Cryptocurrencies, Exchange tokens, ISO 20022, Layer 1, Made in America, Real-world assets, Smart contract platforms;Sell
+CC;19;0.095854 USD;+11.65%;3.86 B USD;24.29 M USD;40.3 B;0.0063;—;Cryptocurrencies, Enterprise solutions, Interoperability, Layer 1, Privacy, Scaling, Smart contract platforms;Buy
+BCH;20;181.17 USD;+0.24%;3.65 B USD;28.6 M USD;20.14 M;0.0078;0.11%;Cryptocurrencies, Layer 1, Made in America;Sell
+RLUSD;21;0.99981 USD;−0.03%;3.11 B USD;118.75 M USD;3.12 B;0.0381;0.04%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins;Strong sell
+LTC;22;39.744 USD;−1.51%;3.1 B USD;77.94 M USD;77.98 M;0.0251;0.46%;Cryptocurrencies, Layer 1, Made in America, Privacy;Sell
+NEAR;23;2.2291 USD;+5.03%;2.93 B USD;142.2 M USD;1.32 B;0.0485;0.39%;Data management and AI, Interoperability, Layer 1, Made in America, Smart contract platforms;Sell
+UNI;24;4.6470 USD;+5.53%;2.89 B USD;94.33 M USD;621.31 M;0.0327;0.62%;DAO, Decentralized exchange, DeFi, Exchange tokens, Made in America;Neutral
+XAUT;25;3,575.49 USD;−0.23%;2.68 B USD;54.08 M USD;749.42 K;0.0202;0.06%;Real-world assets;Strong sell
+USDG;26;1.0001 USD;−0.01%;2.54 B USD;15.64 M USD;2.54 B;0.0061;0.03%;Asset-backed stablecoins, Stablecoins;Buy
+PYUSD;27;0.99701 USD;−0.26%;2.49 B USD;39.45 M USD;2.5 B;0.0158;0.02%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins;Strong sell
+AVAX;28;5.5826 USD;+0.57%;2.5 B USD;34.13 M USD;447.12 M;0.0137;0.26%;Layer 1, Made in America, Real-world assets, Smart contract platforms, World Liberty Financial portfolio;Strong sell
+SUI;29;0.55365 USD;+1.37%;2.3 B USD;80.49 M USD;4.16 B;0.0350;0.41%;Developments tools, Layer 1, Made in America, Scaling, Smart contract platforms, World Liberty Financial portfolio;Strong sell
+TAO;30;174.36 USD;−0.93%;2.05 B USD;58.56 M USD;11.73 M;0.0286;0.69%;DAO, Data management and AI, DePIN, Distributed computing and storage, Layer 1, Oracles;Neutral
+GRAM;31;0.70109 USD;−0.76%;2.06 B USD;21.22 M USD;2.95 B;0.0103;0.16%;Layer 1;Strong sell
+HBAR;32;0.045344 USD;+1.31%;2.01 B USD;22.67 M USD;44.35 B;0.0113;0.38%;DeFi, Enterprise solutions, ISO 20022, Layer 1, Made in America, Real-world assets, Smart contract platforms;Strong sell
+USD1;33;0.99928 USD;−0.01%;1.95 B USD;226.18 M USD;1.95 B;0.1160;—;Asset-backed stablecoins, Made in America, Stablecoins, World Liberty Financial portfolio;Buy
+VVV;34;38.064 USD;+17.84%;1.91 B USD;87.31 M USD;50.11 M;0.0458;0.39%;Data management and AI, Made in America;Strong buy
+U;35;0.99911 USD;−0.06%;1.84 B USD;136.69 M USD;1.84 B;0.0745;—;Asset-backed stablecoins, Stablecoins;Strong sell
+OKB;36;86.426 USD;+1.35%;1.81 B USD;18.6 M USD;21 M;0.0102;0.06%;Layer 1, Made in China;Neutral
+SHIB;37;0.30758e-5 USD;+0.98%;1.81 B USD;15.35 M USD;589.24 T;0.0085;0.41%;Animal memes, Cryptocurrencies, Memes;Sell
+CRO;38;0.031389 USD;+1.02%;1.67 B USD;2.16 M USD;53.19 B;0.0013;0.07%;Centralized exchange, Exchange tokens, Layer 1, Payments, Smart contract platforms;Sell
+ENA;39;0.12235 USD;+0.72%;1.66 B USD;120.23 M USD;13.59 B;0.0723;0.20%;DeFi, World Liberty Financial portfolio;Neutral
+PUMP;40;0.0034786 USD;+11.56%;1.57 B USD;119.08 M USD;450.47 B;0.0760;1.46%;—;Buy
+PAXG;41;3,567.03 USD;−0.30%;1.55 B USD;26.75 M USD;433.33 K;0.0173;0.03%;Real-world assets;Strong sell
+PEPE;42;0.37511e-5 USD;+1.03%;1.55 B USD;82.35 M USD;413.77 T;0.0531;0.42%;Memes;Sell
+USDD;43;0.99722 USD;+0.08%;1.47 B USD;7.59 M USD;1.47 B;0.0052;0.28%;Algorithmic stablecoins, Asset-backed stablecoins, Made in China, Stablecoins;Buy
+AAVE;44;95.088 USD;+4.32%;1.47 B USD;51.47 M USD;15.45 M;0.0350;0.58%;DAO, DeFi, Lending and borrowing, Made in America, World Liberty Financial portfolio;Neutral
+JST;45;0.17821 USD;+5.60%;1.43 B USD;21.93 M USD;8.02 B;0.0154;0.02%;DeFi;Strong buy
+QNT;46;116.63 USD;+2.49%;1.41 B USD;15.43 M USD;12.07 M;0.0110;0.08%;Interoperability, ISO 20022, Real-world assets;Sell
+PIEVERSE;47;4.4935 USD;+0.21%;1.35 B USD;19.9 M USD;300.35 M;0.0147;—;Payments;Buy
+M;48;0.47145 USD;+2.14%;1.09 B USD;1.59 M USD;2.31 B;0.0015;0.01%;Layer 1, Memes;Sell
+ASTER;49;0.39304 USD;+1.11%;1.07 B USD;16.55 M USD;2.73 B;0.0154;0.12%;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Made in China, Perpetuals;Sell
+SKY;50;0.043577 USD;−3.28%;1.01 B USD;10.87 M USD;23.22 B;0.0107;0.04%;Cryptocurrencies, DAO, DeFi, Lending and borrowing, Real-world assets;Strong sell
+MORPHO;51;1.4561 USD;−0.68%;984.17 M USD;7.43 M USD;675.89 M;0.0076;0.04%;DeFi, Lending and borrowing;Sell
+ALGO;52;0.10865 USD;+3.13%;987.67 M USD;31.95 M USD;9.09 B;0.0323;0.38%;ISO 20022, Layer 1, Made in America, Real-world assets, Smart contract platforms;Buy
+WLD;53;0.24158 USD;+0.33%;933.11 M USD;57.96 M USD;3.86 B;0.0621;0.14%;Identity, Made in America;Sell
+DOT;54;0.51490 USD;−0.54%;885.09 M USD;22.53 M USD;1.72 B;0.0255;0.65%;Layer 1, Smart contract platforms;Strong sell
+BGB;55;1.1964 USD;−0.06%;837.47 M USD;3.87 M USD;699.99 M;0.0046;0.02%;Centralized exchange, Exchange tokens, Made in China;Sell
+ICP;56;1.4145 USD;+3.37%;792.24 M USD;14.81 M USD;560.09 M;0.0187;0.24%;Data management and AI, DeFi, DePIN, Distributed computing and storage, Layer 1, Smart contract platforms;Sell
+ETC;57;4.6690 USD;−0.33%;744.27 M USD;7.61 M USD;159.41 M;0.0102;0.04%;Layer 1, Smart contract platforms;Sell
+ONDO;58;0.14749 USD;+2.24%;718.18 M USD;50.08 M USD;4.87 B;0.0697;0.67%;Made in America, Real-world assets, World Liberty Financial portfolio;Sell
+ARB;59;0.097188 USD;+1.85%;700.26 M USD;34.3 M USD;7.21 B;0.0490;0.42%;DAO, Scaling, Web3;Sell
+NIGHT;60;0.039929 USD;+3.33%;663.12 M USD;8.71 M USD;16.61 B;0.0131;—;Privacy;Neutral
+GT;61;6.2184 USD;+0.21%;651.45 M USD;3.37 M USD;104.76 M;0.0052;0.00%;Centralized exchange, Exchange tokens, Made in China;Sell
+JUP;62;0.19153 USD;+2.41%;651.55 M USD;9.49 M USD;3.4 B;0.0146;0.12%;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Interoperability, Perpetuals;Strong sell
+PI;63;0.054733 USD;+0.59%;631.79 M USD;2.01 M USD;11.54 B;0.0032;—;Layer 1;Buy
+LIT;64;2.4692 USD;−2.94%;617.3 M USD;18.43 M USD;250 M;0.0299;—;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Perpetuals;Sell
+MNT;65;0.18615 USD;+2.90%;616.53 M USD;5.45 M USD;3.31 B;0.0088;0.02%;DAO, DeFi, Made in China, Scaling;Sell
+KAS;66;0.022311 USD;−0.27%;622.09 M USD;5.28 M USD;27.88 B;0.0085;0.50%;Cryptocurrencies, Layer 1, Made in America;Strong sell
+POL;67;0.055157 USD;−0.41%;584.11 M USD;7.5 M USD;10.59 B;0.0128;0.05%;Scaling;Strong sell
+CAKE;68;1.4933 USD;+0.32%;560.51 M USD;5.52 M USD;375.35 M;0.0099;0.16%;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Perpetuals;Neutral
+BIANRENSHENG;69;0.55869 USD;+2.68%;558.69 M USD;2.43 M USD;1 B;0.0044;—;Memes;Strong buy
+RENDER;70;0.99056 USD;+1.05%;551.1 M USD;9.46 M USD;556.35 M;0.0172;0.08%;NFTs and collectibles, Data management and AI, DePIN, Distributed computing and storage, Gaming, Made in America, Metaverse, Scaling, Social media and content, Web3;Strong sell
+XDC;71;0.023718 USD;+0.13%;535.32 M USD;3.1 M USD;22.57 B;0.0058;0.07%;Enterprise solutions, ISO 20022, Layer 1, Real-world assets, Smart contract platforms;Sell
+INJ;72;4.9788 USD;+2.21%;497.74 M USD;24.26 M USD;99.97 M;0.0487;0.70%;Data management and AI, DeFi, Interoperability, Layer 1, Made in America, Privacy, Real-world assets, Smart contract platforms, Web3;Sell
+TUSD;73;0.99828 USD;−0.04%;493.66 M USD;14.43 M USD;494.52 M;0.0292;0.00%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins;Sell
+ATOM;74;0.90691 USD;+0.58%;490.12 M USD;5.89 M USD;540.43 M;0.0120;0.06%;Interoperability, Layer 1, Smart contract platforms;Sell
+STRK;75;0.054156 USD;−2.00%;437.35 M USD;55.28 M USD;8.08 B;0.1264;0.45%;Privacy, Scaling, Smart contract platforms, Web3;Buy
+EURC;76;1.0678 USD;+0.04%;432.17 M USD;13.95 M USD;404.73 M;0.0323;0.04%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins;Sell
+ZRO;77;0.51436 USD;−8.08%;417.92 M USD;23.22 M USD;812.5 M;0.0556;0.11%;Interoperability;Strong sell
+KCS;78;2.7820 USD;+2.58%;388.52 M USD;4.9 M USD;139.66 M;0.0126;0.39%;Centralized exchange, Exchange tokens, Made in China;Sell
+BTT;79;0.3936e-6 USD;0.00%;379.99 M USD;16.83 M USD;965.42 T;0.0443;0.25%;DePIN, Distributed computing and storage, Web3;Buy
+FIL;80;0.43517 USD;+4.27%;375.69 M USD;13.35 M USD;863.32 M;0.0355;0.08%;Data management and AI, DePIN, Distributed computing and storage, Layer 1, Made in America, Web3;Neutral
+DASH;81;28.839 USD;+1.34%;371.33 M USD;11.76 M USD;12.88 M;0.0317;0.02%;Cryptocurrencies, DAO, Made in America, Privacy;Sell
+VET;82;0.0040904 USD;−0.03%;351.71 M USD;1.9 M USD;85.99 B;0.0054;0.17%;Internet of things, Layer 1, Logistics, Made in China, Real-world assets, Smart contract platforms;Sell
+RAY;83;1.2743 USD;+0.54%;344.18 M USD;4.29 M USD;270.09 M;0.0125;0.24%;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Perpetuals;Sell
+FLR;84;0.0037732 USD;−1.78%;332.87 M USD;1.33 M USD;88.22 B;0.0040;0.06%;Developments tools, Interoperability, ISO 20022, Layer 1;Strong sell
+STX;85;0.17524 USD;+2.04%;331.86 M USD;3.63 M USD;1.89 B;0.0109;0.06%;NFTs and collectibles, DeFi, Gaming, Made in America, Metaverse, Smart contract platforms, Web3;Sell
+NEXO;86;0.51214 USD;+0.42%;330.92 M USD;1.03 M USD;646.15 M;0.0031;0.03%;Lending and borrowing, Payments;Sell
+AERO;87;0.37917 USD;−1.69%;324.14 M USD;10.38 M USD;854.87 M;0.0320;0.10%;Decentralized exchange, DeFi, Exchange tokens, Made in America;Sell
+ETHFI;88;0.32941 USD;−0.77%;318 M USD;7.9 M USD;965.35 M;0.0249;0.13%;DeFi;Strong sell
+PYTH;89;0.037338 USD;+1.18%;294.04 M USD;4.78 M USD;7.87 B;0.0163;0.04%;Interoperability, Oracles;Sell
+APT;90;0.32682 USD;+0.06%;292.71 M USD;7.74 M USD;895.64 M;0.0264;0.24%;Layer 1, Made in America, Smart contract platforms;Sell
+BSV;91;13.929 USD;+2.01%;280.41 M USD;2.78 M USD;20.13 M;0.0099;0.02%;Cryptocurrencies, Scaling;Sell
+TRUMP;92;0.75901 USD;+4.56%;279.74 M USD;35.34 M USD;368.56 M;0.1263;0.13%;Made in America, Memes;Neutral
+SPX;93;0.27177 USD;+2.46%;253.02 M USD;4.52 M USD;930.99 M;0.0179;0.81%;Memes;Neutral
+FDUSD;94;0.99734 USD;+0.18%;251.36 M USD;31.64 M USD;252.03 M;0.1259;0.00%;Asset-backed stablecoins, Fiat-backed stablecoins, Stablecoins;Strong buy
+SUN;95;0.013090 USD;+0.41%;251.52 M USD;8.85 M USD;19.21 B;0.0352;0.02%;DeFi, Made in China, Payments;Sell
+MON;96;0.0090145 USD;+3.80%;244.07 M USD;20.23 M USD;27.08 B;0.0829;—;DeFi, Layer 1, Smart contract platforms;Neutral
+TIA;97;0.23618 USD;+2.39%;236.85 M USD;8.58 M USD;1 B;0.0362;0.04%;Developments tools, Layer 1, Scaling;Sell
+SEI;98;0.029470 USD;+2.63%;233.98 M USD;8.41 M USD;7.94 B;0.0360;0.02%;Developments tools, Layer 1, Made in America, World Liberty Financial portfolio;Sell
+STABLE;99;0.011811 USD;−2.52%;212.6 M USD;2.48 M USD;18 B;0.0117;—;Enterprise solutions, Layer 1, Payments;Sell
+CRV;100;0.13035 USD;+1.29%;208.26 M USD;10.21 M USD;1.6 B;0.0490;0.07%;DAO, Decentralized exchange, DeFi, Exchange tokens;Sell
+PENGU;101;0.0034153 USD;+9.65%;214.69 M USD;11.61 M USD;62.86 B;0.0541;0.09%;Animal memes, NFTs and collectibles, Made in America, Memes;Neutral
+VIRTUAL;102;0.30836 USD;+0.42%;203.24 M USD;8.99 M USD;659.09 M;0.0442;0.05%;Data management and AI, Gaming, Metaverse;Sell
+KITE;103;0.066017 USD;+4.14%;197.13 M USD;4.24 M USD;2.99 B;0.0215;—;Data management and AI, Layer 1, Web3;Sell
+XTZ;104;0.17828 USD;−0.23%;197.03 M USD;2.16 M USD;1.11 B;0.0109;0.23%;Layer 1, Made in America, Privacy, Smart contract platforms;Strong sell
+SENT;105;0.026982 USD;−1.03%;195.29 M USD;5.12 M USD;7.24 B;0.0262;—;Data management and AI;Buy
+BEAM;106;0.0033728 USD;+3.17%;193.89 M USD;2.4 M USD;57.49 B;0.0124;0.01%;Gaming;Sell
+LUNC;107;0.000034684 USD;+0.42%;191.38 M USD;1.89 M USD;5.52 T;0.0099;0.18%;Layer 1, Payments, Smart contract platforms;Sell
+FET;108;0.073437 USD;−2.10%;189.1 M USD;19.26 M USD;2.58 B;0.1019;0.14%;Data management and AI, Interoperability, Layer 1;Strong sell
+LDO;109;0.21937 USD;+4.99%;180.52 M USD;7.25 M USD;822.92 M;0.0401;0.03%;DAO, DeFi, Derivatives;Neutral
+GNO;110;65.925 USD;+0.52%;174.01 M USD;487.98 K USD;2.64 M;0.0028;0.01%;DeFi, Exchange tokens, Layer 1, Prediction markets;Sell
+PENDLE;111;0.99464 USD;+8.73%;173.38 M USD;14.1 M USD;174.32 M;0.0813;0.07%;DeFi, Real-world assets, Social media and content, Web3;Sell
+BONK;112;0.18824e-5 USD;+2.14%;165.64 M USD;7.43 M USD;87.99 T;0.0448;0.16%;Animal memes, Made in America, Memes;Sell
+WLFI;113;0.0061940 USD;−0.87%;165.16 M USD;10.9 M USD;26.66 B;0.0660;0.23%;DeFi, Made in America;Sell
+RUNE;114;0.48226 USD;−0.82%;158.45 M USD;3.93 M USD;328.56 M;0.0248;0.12%;Decentralized exchange, DeFi, Exchange tokens, Layer 1;Neutral
+NFT;115;0.15748e-6 USD;−1.11%;155.92 M USD;5.94 M USD;990.11 T;0.0381;0.09%;NFTs and collectibles, Marketplace;Sell
+KAIA;116;0.023863 USD;−0.91%;155.1 M USD;3.02 M USD;6.5 B;0.0195;0.01%;Enterprise solutions, Layer 1;Strong sell
+CAP;117;0.099420 USD;−0.22%;155.1 M USD;38.25 M USD;1.56 B;0.2466;—;DeFi;Sell
+CFX;118;0.028820 USD;−0.49%;151.76 M USD;2.23 M USD;5.27 B;0.0147;0.01%;DeFi, Interoperability, Layer 1, Made in China, Smart contract platforms, Web3;Sell
+GRT;119;0.013220 USD;+0.65%;146.82 M USD;1.61 M USD;11.11 B;0.0110;0.03%;Data management and AI, Enterprise solutions, Made in America, Web3;Sell
+VSN;120;0.037374 USD;−0.57%;138.97 M USD;1.32 M USD;3.72 B;0.0095;0.00%;—;Neutral
+OP;121;0.061679 USD;+3.75%;141.29 M USD;12.43 M USD;2.29 B;0.0880;0.06%;Made in America, Scaling;Sell
+FLOKI;122;0.000014582 USD;+0.05%;138.37 M USD;3.81 M USD;9.49 T;0.0275;0.07%;Animal memes, Gaming, Memes, Metaverse;Strong sell
+IMX;123;0.067164 USD;−1.10%;134.33 M USD;2.25 M USD;2 B;0.0167;0.02%;NFTs and collectibles, Developments tools, Gaming, Marketplace, Scaling;Sell
+DCR;124;7.5722 USD;+0.99%;134.45 M USD;2.38 M USD;17.76 M;0.0177;0.03%;Cryptocurrencies, DAO, Layer 1, Made in America, Privacy;Sell
+AR;125;2.0401 USD;+2.45%;133.94 M USD;2.38 M USD;65.65 M;0.0178;0.03%;DePIN, Distributed computing and storage, Layer 1, Web3;Sell
+ZBCN;126;0.0012992 USD;−4.57%;129.92 M USD;1.13 M USD;100 B;0.0087;0.07%;DeFi, DePIN, ISO 20022, Made in America, Payments, Real-world assets;Strong sell
+MX;127;1.4100 USD;−0.06%;129.49 M USD;2.98 M USD;91.84 M;0.0230;0.00%;Centralized exchange, Exchange tokens, Made in China;Sell
+JASMY;128;0.0025886 USD;+0.88%;127.99 M USD;3.06 M USD;49.44 B;0.0239;0.04%;Internet of things;Sell
+GOMINING;129;0.30776 USD;−0.74%;123.78 M USD;16.52 M USD;402.21 M;0.1335;0.08%;NFTs and collectibles, Gaming;Strong sell
+XPL;130;0.023844 USD;+3.17%;124.39 M USD;17.54 M USD;5.22 B;0.1410;0.05%;Layer 1, Payments;Sell
+SOON;131;0.18304 USD;+1.74%;121.77 M USD;2.03 M USD;665.28 M;0.0167;—;Interoperability;Sell
+P;132;0.75418 USD;+2.39%;120.67 M USD;11.55 M USD;160 M;0.0958;—;Gambling, Prediction markets;Strong buy
+ENS;133;2.7626 USD;−0.13%;116.8 M USD;3.89 M USD;42.28 M;0.0333;0.01%;DAO, Identity, Web3;Strong sell
+KMNO;134;0.018391 USD;+10.38%;116.29 M USD;25.05 M USD;6.32 B;0.2154;0.02%;DeFi, Lending and borrowing;Neutral
+TEL;135;0.0012307 USD;+3.15%;115.19 M USD;881.38 K USD;93.6 B;0.0077;0.14%;Cryptocurrencies, DeFi, Identity, Layer 1, Made in America, Payments, Real-world assets;Sell
+TRAC;136;0.22448 USD;+4.73%;112.2 M USD;6.48 M USD;499.8 M;0.0577;0.02%;Data management and AI, DePIN, Distributed computing and storage, Enterprise solutions, Interoperability, Marketplace, Privacy, Real-world assets, Web3;Neutral
+USELESS;137;0.10925 USD;−0.31%;109.15 M USD;7.17 M USD;999.08 M;0.0657;0.04%;Memes;Neutral
+FF;138;0.029189 USD;−9.51%;109.43 M USD;21.17 M USD;3.75 B;0.1934;0.04%;—;Strong sell
+IOTA;139;0.022925 USD;−0.46%;110.38 M USD;3.26 M USD;4.81 B;0.0295;0.06%;ISO 20022, Layer 1, Real-world assets;Sell
+S;140;0.024878 USD;+0.84%;108.88 M USD;1.54 M USD;4.38 B;0.0141;0.20%;Layer 1;Sell
+WIF;141;0.10904 USD;+0.30%;108.91 M USD;12.24 M USD;998.84 M;0.1124;0.09%;Animal memes, Memes;Strong sell
+XCN;142;0.0026401 USD;−1.78%;107.19 M USD;6.74 M USD;40.6 B;0.0629;0.07%;Enterprise solutions, Layer 1, Made in America;Sell
+AKT;143;0.35286 USD;+4.40%;106.33 M USD;1.23 M USD;301.35 M;0.0116;0.03%;Data management and AI, DePIN, Distributed computing and storage, Made in America, Web3;Sell
+THETA;144;0.10456 USD;−0.78%;104.56 M USD;1.66 M USD;1 B;0.0159;0.02%;Data management and AI, DePIN, Distributed computing and storage, Enterprise solutions, Layer 1, Made in America, Smart contract platforms, Social media and content, Web3;Sell
+ICNT;145;0.39565 USD;+50.11%;100.1 M USD;67.64 M USD;253.01 M;0.6757;0.12%;DePIN, Distributed computing and storage, Enterprise solutions;Strong buy
+TWT;146;0.23390 USD;−0.40%;100.54 M USD;444.38 K USD;429.86 M;0.0044;0.02%;Payments;Sell
+COMP;147;9.9120 USD;+2.51%;99.12 M USD;4.95 M USD;10 M;0.0499;0.01%;DAO, DeFi, Lending and borrowing, Made in America;Sell
+NEO;148;1.3505 USD;+0.19%;95.26 M USD;2.53 M USD;70.54 M;0.0266;0.04%;Enterprise solutions, Made in China, Smart contract platforms;Sell
+BAT;149;0.062935 USD;−0.19%;94.14 M USD;4.57 M USD;1.5 B;0.0486;0.01%;Data management and AI, Interoperability, Made in America, Marketing, Smart contract platforms, Social media and content, Web3;Sell
+JTO;150;0.17021 USD;+5.20%;94.01 M USD;8.29 M USD;552.3 M;0.0882;0.02%;DAO, DeFi, Derivatives;Neutral
+MET;151;0.16035 USD;+3.39%;91.98 M USD;4.08 M USD;573.61 M;0.0443;—;Decentralized exchange, DeFi, Exchange tokens, Web3;Sell
+XEC;152;0.45375e-5 USD;+2.60%;91.34 M USD;1.62 M USD;20.13 T;0.0178;0.14%;Cryptocurrencies, Layer 1;Sell
+AXS;153;0.51598 USD;+0.21%;90.9 M USD;5.2 M USD;176.17 M;0.0572;0.08%;NFTs and collectibles, Gaming, Metaverse;Strong sell
+MANA;154;0.045157 USD;+1.96%;90.54 M USD;2.86 M USD;2 B;0.0316;0.02%;NFTs and collectibles, Gaming, Metaverse;Sell
+A;155;0.053251 USD;−1.61%;89.94 M USD;2.69 M USD;1.69 B;0.0299;0.02%;Cryptocurrencies, DeFi, Enterprise solutions, Made in America, Smart contract platforms;Strong sell
+GEOD;156;0.18469 USD;+1.14%;89.44 M USD;198.36 K USD;484.25 M;0.0022;0.06%;DePIN, Distributed computing and storage;Sell
+FLUID;157;1.0330 USD;−0.30%;86.46 M USD;548.63 K USD;83.7 M;0.0063;0.03%;DAO, DeFi;Sell
+CVX;158;0.86437 USD;+4.16%;86.42 M USD;1.4 M USD;99.99 M;0.0161;0.00%;DeFi;Sell
+AWE;159;0.041858 USD;+1.03%;81.31 M USD;1 M USD;1.94 B;0.0123;0.01%;DeFi, Payments;Sell
+SAND;160;0.027508 USD;+0.27%;80.81 M USD;4.4 M USD;2.94 B;0.0544;0.00%;NFTs and collectibles, Gaming, Marketplace, Metaverse;Strong sell
+B;161;0.079154 USD;+5.01%;79.15 M USD;203.98 K USD;1 B;0.0026;0.00%;Memes, World Liberty Financial portfolio;Sell
+SYRUP;162;0.066695 USD;+1.93%;79.23 M USD;1.46 M USD;1.19 B;0.0184;0.02%;DAO, DeFi, Real-world assets;Sell
+PONS;163;0.11669 USD;+1.63%;77.6 M USD;8.75 M USD;665.03 M;0.1127;—;—;Sell
+EGLD;164;2.4349 USD;+2.61%;76.67 M USD;3.49 M USD;31.49 M;0.0455;0.10%;Data management and AI, DeFi, DePIN, Distributed computing and storage, Enterprise solutions, Gaming, Identity, Layer 1, Loyalty and rewards, Metaverse, Payments, Scaling, Smart contract platforms, Web3;Sell
+GRASS;165;0.31703 USD;+8.96%;77.33 M USD;8.72 M USD;243.91 M;0.1127;0.03%;Data management and AI, DePIN;Neutral
+SFP;166;0.15057 USD;+0.35%;75.28 M USD;518.77 K USD;500 M;0.0069;0.10%;Payments;Sell
+PROM;167;4.1300 USD;−2.36%;75.37 M USD;2.33 M USD;18.25 M;0.0309;0.01%;NFTs and collectibles, Marketplace;Sell
+AIOZ;168;0.056983 USD;−0.50%;74.06 M USD;2.13 M USD;1.3 B;0.0288;0.01%;Data management and AI, DePIN, Distributed computing and storage, Layer 1, Web3;Sell
+EDGE;169;0.21267 USD;−1.20%;74.43 M USD;582.28 K USD;350 M;0.0078;—;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Perpetuals;Sell
+ZAMA;170;0.029594 USD;+5.50%;73.89 M USD;7.63 M USD;2.5 B;0.1033;—;Interoperability, Privacy;Sell
+TAG;171;0.00068569 USD;−0.13%;74.33 M USD;1.02 M USD;108.4 B;0.0137;—;Data management and AI;Neutral
+WEMIX;172;0.14580 USD;+3.57%;73.12 M USD;190.39 K USD;501.51 M;0.0026;0.05%;Gaming, Layer 1, Marketplace, Scaling;Buy
+GMX;173;6.7521 USD;+2.63%;72.66 M USD;1.43 M USD;10.76 M;0.0196;0.01%;Decentralized exchange, DeFi, Derivatives, Exchange tokens, Perpetuals;Sell
+GLM;174;0.072305 USD;+2.95%;72.31 M USD;1.22 M USD;1 B;0.0168;0.01%;Data management and AI, DePIN, Distributed computing and storage, Payments, Web3;Sell
+EIGEN;175;0.067002 USD;+1.14%;71.82 M USD;2.34 M USD;1.07 B;0.0326;0.04%;Made in America;Sell
+1INCH;176;0.049348 USD;+1.09%;70.21 M USD;1.5 M USD;1.42 B;0.0214;0.01%;Decentralized exchange, DeFi, Exchange tokens, Payments;Sell
+ZK;177;0.0059912 USD;+1.60%;69.64 M USD;2.27 M USD;11.62 B;0.0326;0.08%;Privacy, Scaling;Sell
+DEXE;178;0.82136 USD;+1.35%;68.78 M USD;1.81 M USD;83.73 M;0.0263;0.05%;Asset management, Data management and AI, DeFi;Sell
+WIN;179;0.000069348 USD;−0.40%;68.91 M USD;27.74 M USD;993.7 B;0.4026;0.20%;Data management and AI, DeFi, Gambling, Oracles;Buy
+FIGHT;180;0.024351 USD;+26.54%;73.88 M USD;4.07 M USD;3.03 B;0.0551;—;Sports, Web3;Buy
+FARTCOIN;181;0.067205 USD;+5.06%;67.2 M USD;7.61 M USD;1 B;0.1132;0.12%;Data management and AI, Memes;Neutral
+CHZ;182;0.0062786 USD;−1.09%;67.07 M USD;5.43 M USD;10.68 B;0.0810;0.06%;Layer 1, Loyalty and rewards, Sports;Strong sell
+GENIUS;183;0.20133 USD;+8.13%;67.52 M USD;853.9 K USD;335.38 M;0.0126;—;DeFi, Derivatives, Perpetuals;Sell
+COW;184;0.10968 USD;−3.68%;62.57 M USD;962.19 K USD;570.45 M;0.0154;0.03%;Decentralized exchange, DeFi, Exchange tokens;Buy
+ORCA;185;1.0107 USD;+1.56%;61.45 M USD;2.28 M USD;60.8 M;0.0371;0.02%;Decentralized exchange, DeFi, Exchange tokens;Sell
+SUPER;186;0.091875 USD;+1.50%;60.56 M USD;1.6 M USD;659.16 M;0.0264;0.01%;NFTs and collectibles, Gaming, Made in America;Sell
+ZEN;187;3.2401 USD;+1.36%;60.13 M USD;1.98 M USD;18.56 M;0.0329;0.02%;Enterprise solutions, Made in America, Smart contract platforms, Web3;Sell
+HOME;188;0.013628 USD;+18.09%;60.04 M USD;197.78 M USD;4.41 B;3.2944;—;DeFi, Interoperability, Payments;Buy
+CKB;189;0.0011837 USD;−0.37%;59.39 M USD;2.63 M USD;50.17 B;0.0443;0.03%;Made in China, Scaling, Smart contract platforms;Sell
+DEEP;190;0.0096984 USD;+2.86%;59.6 M USD;1.01 M USD;6.15 B;0.0170;0.01%;Decentralized exchange, DeFi, Exchange tokens;Sell
+DOG;191;0.00057917 USD;−0.60%;57.92 M USD;224.4 K USD;100 B;0.0039;0.12%;Animal memes, Memes;Sell
+PLUME;192;0.0080619 USD;−2.50%;58.39 M USD;2.94 M USD;7.24 B;0.0503;0.07%;Layer 1, Made in America, Real-world assets;Strong sell
+QTUM;193;0.54841 USD;+0.57%;58.23 M USD;1.2 M USD;106.18 M;0.0206;0.00%;Made in China, Smart contract platforms;Strong sell
+CROSS;194;0.096994 USD;+1.79%;57.95 M USD;959.51 K USD;597.51 M;0.0166;0.00%;Gaming;Neutral
+SPK;195;0.015233 USD;+8.05%;55.66 M USD;5.04 M USD;3.65 B;0.0905;0.01%;DeFi, Lending and borrowing;Buy
+RSR;196;0.00090752 USD;+0.56%;56.77 M USD;951.79 K USD;62.55 B;0.0168;0.01%;Cryptocurrencies, Made in America, Real-world assets;Sell
+RIVER;197;1.3606 USD;−2.63%;56.17 M USD;4.63 M USD;41.28 M;0.0824;0.15%;DeFi, Interoperability;Buy
+ZRX;198;0.065302 USD;+8.65%;55.4 M USD;37.74 M USD;848.4 M;0.6812;0.01%;DAO, Decentralized exchange, DeFi, Exchange tokens, Made in America;Neutral
+GAS;199;0.85507 USD;+0.05%;55.57 M USD;609.73 K USD;64.99 M;0.0110;0.05%;Cryptocurrencies, Payments;Sell
+INIT;200;0.22703 USD;+2.58%;50.33 M USD;7.31 M USD;221.68 M;0.1452;0.14%;Interoperability, Layer 1, Smart contract platforms;Buy
